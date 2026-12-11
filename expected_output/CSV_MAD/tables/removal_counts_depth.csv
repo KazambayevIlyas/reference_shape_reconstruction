@@ -1,0 +1,7 @@
+Row,D1,D2,D3,D4
+"S1a System downtime (all velocities zero)",2757,2757,2757,2757
+"S1b Frozen transmission (database repeats previous record)",7625,7625,7625,7625
+"S2 Database field-mapping error (D4 velocity/flow swapped, restored)",0,0,0,0
+"S3 Instrument range",0,0,0,0
+"S4 Moving-median MAD",1510,1311,1414,1321
+"Retained",15404,15603,15500,15593

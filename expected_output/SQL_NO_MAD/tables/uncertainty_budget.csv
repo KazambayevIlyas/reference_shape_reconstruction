@@ -1,0 +1,6 @@
+Component,Min_pct,Max_pct
+"POTOK-100F velocity (+/-1 %, rectangular)",0.5773502691896258,0.5773502691896258
+"GMCM-1 permissible error (+/-(6-V) %, rectangular)",2.524464052031639,2.7222065192290854
+Spatial sampling (two-fold relative RMSE),11.926554138774778,11.926554138774778
+Combined standard uncertainty,12.204464171296465,12.246894924501984
+Expanded uncertainty (k = 2),24.40892834259293,24.493789849003967

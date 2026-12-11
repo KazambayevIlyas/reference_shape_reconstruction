@@ -1,0 +1,12 @@
+Item,Value
+"Sensor",D4
+"Database water_id range",1037-3402
+"First record",2025-04-11 11:39:57
+"Last record",2025-05-02 16:57:35
+"Affected records",2366
+"Content of velocity field: discharge, min-max (m3/h)",40200-277837
+"Content of discharge field: velocity, min-max (m/s)",0.19-1.31
+"Restored velocities outside 0.02-2 m/s",0
+"Records removed by S2",0
+"r with cleaned D2 velocity, before the error (3-11 Apr 2025)",0.82
+"r with cleaned D2 velocity, restored D4 velocity during the error",0.88

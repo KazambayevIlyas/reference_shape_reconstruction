@@ -1,0 +1,38 @@
+Raw records: 27295 (2025-04-03 16:33:07 to 2026-03-20 14:47:13)
+D4 velocity/flow swap (velocity restored from flow field): 2025-04-11 11:39:57 to 2025-05-02 16:57:35, 2366 records
+
+Removal, % of raw records (velocity):
+  S1a System downtime (all velocities zero)                                10.1   10.1   10.1   10.1
+  S1b Frozen transmission (database repeats previous record)               28.1   28.1   28.1   28.1
+  S2 Database field-mapping error (D4 velocity/flow swapped, restored)      0.0    0.0    0.0    0.0
+  S3 Instrument range                                                       0.4    2.3    0.6    0.3
+  S4 Moving-median MAD                                                      0.0    0.0    0.0    0.0
+  Retained                                                                 61.4   59.5   61.2   61.5
+
+Records removed per stage (velocity, counts D1-D4):
+  S1a System downtime (all velocities zero)                                2759   2759   2759   2759
+  S1b Frozen transmission (database repeats previous record)               7667   7667   7667   7667
+  S2 Database field-mapping error (D4 velocity/flow swapped, restored)        0      0      0      0
+  S3 Instrument range                                                       102    615    160     95
+  S4 Moving-median MAD                                                        0      0      0      0
+  Retained                                                                16767  16254  16709  16774
+
+Records removed per stage (depth, counts D1-D4):
+  S1a System downtime (all velocities zero)                                2759   2759   2759   2759
+  S1b Frozen transmission (database repeats previous record)               7667   7667   7667   7667
+  S2 Database field-mapping error (D4 velocity/flow swapped, restored)        0      0      0      0
+  S3 Instrument range                                                         0      0      0      0
+  S4 Moving-median MAD                                                        0      0      0      0
+  Retained                                                                16869  16869  16869  16869
+
+Two-fold test: PCHIP MARE 7.05 %, rRMSE 11.93 %; linear MARE 7.26 %, rRMSE 12.07 %
+
+Validation window: 2025-06-12 09:44:16 to 2025-06-12 11:44:22, 13 records
+Shape factors: [0.954 0.9872 1.024 1.035]
+MAPE 17.21 -> 7.19 %, MAE 0.248 -> 0.103 m/s, RMSE 0.287 -> 0.107 m/s, bias -0.004 -> -0.004 m/s, r -0.778 -> 0.945
+Per-record MAPE: before 17.67 (15.19-20.82), after 8.46 (7.07-22.02)
+Two-fold spatial sampling: mean absolute relative error 7.05 %, relative RMSE 11.93 %
+Uncertainty: u_c 12.20-12.25 %, U(k=2) 24.4-24.5 %
+Baselines (09:00-12:00 calibration): single coefficient 25.03 %, per-sensor 40.04 %
+Discharge over bed strips: before +1.53 %, after +0.37 %
+Sensitivity: MAPE after 4.85-8.16 % over 18 variants
